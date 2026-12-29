@@ -16,11 +16,11 @@ Credit scoring is a high-risk use of AI under the EU AI Act. In the US, the same
 
 | # | Piece | Status |
 |---|-------|--------|
-| 1 | Use case description | Planned |
-| 2 | AI intake form | Planned |
-| 3 | Risk classification (EU AI Act tier and internal tier) | Planned |
-| 4 | ISO/IEC 42001 Annex A gap assessment | Planned |
-| 5 | AI impact assessment | Planned |
+| 1 | [Use case description](01-use-case/README.md) | Done |
+| 2 | [AI intake form](02-intake-form/README.md) | Done |
+| 3 | [Risk classification (EU AI Act tier and internal tier)](03-risk-classification/README.md) | Done |
+| 4 | ISO/IEC 42001 Annex A gap assessment ([part 1](04-iso-42001-gap-assessment/README.md), [part 2](04-iso-42001-gap-assessment/part-2.md)) | Done |
+| 5 | [AI impact assessment](05-impact-assessment/README.md) | Done |
 | 6 | Crosswalk to ISO/IEC 42001, NIST AI RMF and the EU AI Act | Planned |
 | 7 | Risk register | Planned |
 | 8 | Lifecycle diagram | Planned |
