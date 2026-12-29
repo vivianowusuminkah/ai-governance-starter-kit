@@ -4,8 +4,8 @@ This register lists the risks of using the LendLens loan scoring model, how seri
 
 | Source | What it contributed |
 |--------|---------------------|
-| [05-impact-assessment](../05-impact-assessment/README.md) | Risks to applicants and society (R01 to R08, R16, R17) |
-| [04-iso-42001-gap-assessment](../04-iso-42001-gap-assessment/README.md) | Governance and vendor risks from the largest gaps (R09 to R15) |
+| [05-impact-assessment](../05-impact-assessment/README.md) | Risks to applicants and society (R01 to R08 and R16) |
+| [04-iso-42001-gap-assessment](../04-iso-42001-gap-assessment/README.md) | Governance and vendor risks from the largest gaps (R09 to R15 and R17) |
 | [06-crosswalk](../06-crosswalk/README.md) | The EU AI Act and NIST links in the last table |
 
 Everything here is fictional.
