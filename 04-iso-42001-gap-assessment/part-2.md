@@ -87,6 +87,14 @@ Because LendLens is high-risk under the EU AI Act (see [03-risk-classification](
 | 5 | Tell applicants that AI is used, explain decisions, and add AI to incident and reporting plans | A.8.2 to A.8.5 | Compliance with Customer Operations | First 120 days |
 | 6 | Set responsible use rules, override rules and goals, and train reviewers | A.4.6, A.9.2, A.9.3 | Head of Underwriting | First 120 days |
 
+## A note on evidence
+
+The ratings in this assessment come from facts written for this scenario. They are not based on real evidence, because Fernhill has no real systems, documents or logs.
+
+In a real assessment, evidence would be pulled from the source wherever possible: exports of configurations and access lists, decision logs, monitoring data, signed policies and contracts. Pulling it from systems, for example as JSON, makes the result repeatable and checkable, and it shows gaps that people forget to mention.
+
+A possible next step for this project is a small set of synthetic evidence files, such as a LendLens decision log and a model inventory entry, with a script that checks them against selected controls.
+
 ## What a real organization would do differently
 
 A real assessment would collect evidence for every rating, such as documents, logs and interviews, rather than taking statements at face value. It would be done or reviewed by someone independent of the team being assessed. Fernhill would then record which controls apply in a Statement of Applicability, run an internal audit, and only then consider certification by an accredited body.
