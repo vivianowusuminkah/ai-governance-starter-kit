@@ -18,6 +18,8 @@ Each row is a governance theme. The framework columns point to where that theme 
 
 The mappings are approximate. The frameworks overlap, but they do not match one to one, and this table is my own reading of them.
 
+This table covers the rules for high-risk systems, because LendLens is high-risk. The Act also bans some uses, sets transparency duties for lower-risk systems and has separate rules for general-purpose AI models.
+
 | Theme | ISO/IEC 42001 | NIST AI RMF | EU AI Act (high-risk) | Falls on | Fernhill today |
 |-------|---------------|-------------|-----------------------|----------|----------------|
 | AI policy and governance structure | Clause 5.2, A.2.2 to A.2.4 | GOVERN 1 | Art. 17 (quality management system) | Provider, and Fernhill as good practice | Partly met, one Gap (A.2.2 to A.2.4) |
