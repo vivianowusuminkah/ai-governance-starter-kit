@@ -1,2 +1,45 @@
-# ai-governance-starter-kit
-One fictional AI use case taken through the full AI governance process: intake, risk classification, an ISO/IEC 42001 gap assessment, control mapping to NIST AI RMF and the EU AI Act, and a risk register.
+# AI Governance Starter Kit
+
+**One fictional AI use case taken through the full AI governance process.**
+
+This project follows one fictional AI system from intake to a risk decision. It uses ISO/IEC 42001, ISO/IEC 27001, the NIST AI RMF and the EU AI Act. It is a learning and portfolio project. It is not legal advice, and it is not a certification or audit of any real company.
+
+All companies, people, data and systems here are fictional.
+
+## The scenario
+
+**Fernhill Credit** is a fictional online lender that makes personal loans in the United States, Ireland and Germany. It uses **LendLens**, an AI model that scores loan applications and recommends approve, decline or send to a human underwriter. A person reviews every decline, and customers must be told why they were declined.
+
+Credit scoring is a high-risk use of AI under the EU AI Act. In the US, the same decisions raise fair lending and explanation requirements. That makes this a useful case for comparing rules and showing how one process covers both.
+
+## What this project covers
+
+| # | Piece | Status |
+|---|-------|--------|
+| 1 | Use case description | Planned |
+| 2 | AI intake form | Planned |
+| 3 | Risk classification (EU AI Act tier and internal tier) | Planned |
+| 4 | ISO/IEC 42001 Annex A gap assessment | Planned |
+| 5 | AI impact assessment | Planned |
+| 6 | Crosswalk to ISO/IEC 42001, NIST AI RMF and the EU AI Act | Planned |
+| 7 | Risk register | Planned |
+| 8 | Lifecycle diagram | Planned |
+| 9 | Governance layer: roles, three lines of defense, fairness check, ISO/IEC 27001 view, delivery flow | Planned |
+
+## How to read it
+
+Start with the use case, then follow the numbers in order. The governance layer shows who does what and how a request moves from intake to a decision.
+
+## How I used AI
+
+I used AI tools to help draft parts of this project. I reviewed, corrected and own every document. Where AI helped, the file says so.
+
+## What I would do differently in production
+
+A real organization would involve legal counsel, review real data and logs, test the model, review suppliers and decide on formal certification. This project does none of that.
+
+## About
+
+Built by Vivian Owusu-Minkah as a portfolio project. The project idea comes from the GRC Engineering Club Get Hired packet.
+
+[LinkedIn](https://www.linkedin.com/in/vivian-owusu-minkah-aigp-pmp-csm-9a19676a/)
