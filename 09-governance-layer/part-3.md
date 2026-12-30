@@ -105,7 +105,7 @@ The design says human reviewers check every decline. That is only useful if the 
 - **Sampling.** The Business owner samples reviewed declines. Compliance checks outcomes by group.
 - **Escalation.** Reviewers know how to raise a concern, and it reaches the Model owner and Compliance.
 
-Under EU data protection law, people have rights around decisions made only by automated means that significantly affect them. A court ruling in 2023 involving a German credit scoring agency treated the score itself as an automated decision where lenders rely on it heavily. That makes real human review important for Fernhill's German customers. Check the current law with Legal.
+Under EU data protection law, people have rights around decisions made only by automated means that significantly affect them. A 2023 ruling by the EU Court of Justice ([case C-634/21](https://curia.europa.eu/jcms/jcms/p1_4213242/en)) involving a German credit scoring agency treated the score itself as an automated decision where lenders rely on it heavily. Some lawyers read the ruling narrowly. That makes real human review important for Fernhill's German customers. Check the current law with Legal.
 
 ## Who does what
 
