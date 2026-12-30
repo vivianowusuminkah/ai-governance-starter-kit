@@ -63,6 +63,45 @@ Fernhill uses four tiers. Tier 1 is the highest.
 | 3 | Limited | Light review |
 | 4 | Minimal | Register only |
 
+### How the tier is decided
+
+The tier follows impact, not technology. Apply the steps in this order.
+
+**Step 1: automatic Tier 1.** If any of these is true, the use case is Tier 1 and no scoring is needed:
+
+- It makes, or strongly influences, decisions about access to credit, jobs, housing, insurance, education, health care or essential services.
+- It is classed as high-risk under the EU AI Act.
+- A failure could seriously harm people or put the company in breach of a law or regulator expectation.
+
+**Step 2: otherwise, count the risk factors.** Give one point for each factor that applies:
+
+- Uses personal or sensitive data.
+- Affects customers or the public directly, not only staff.
+- Its output is acted on with little or no human check.
+- Depends on a third-party vendor or model.
+- Uses generative AI.
+- Is used in more than one country or regulatory region.
+
+| Points | Tier |
+|--------|------|
+| 4 to 6 | Tier 2 |
+| 2 to 3 | Tier 3 |
+| 0 to 1 | Tier 4 |
+
+A reviewer can move a use case up a tier with a written reason. Moving one down needs the AI Governance Committee to agree.
+
+### Examples
+
+These examples are fictional and show how the steps work. They are not a list of real Fernhill systems.
+
+| Use case | Step 1 | Points | Tier | Why |
+|----------|--------|--------|------|-----|
+| LendLens: credit decisions on loan applications | Yes, access to credit and EU high-risk | Not needed | 1 | Decides who gets a loan |
+| Resume screening tool that ranks job applicants | Yes, access to jobs | Not needed | 1 | Strongly influences who is hired |
+| Card fraud alert tool used in the US and Ireland, analysts review every alert, vendor built | No. Fraud detection is carved out of the EU credit scoring category | 4 (personal data, affects customers, vendor, two regions) | 2 | Significant, but a person decides |
+| Staff HR policy question assistant, vendor generative AI, no personal data | No | 3 (little human check, vendor, generative AI) | 3 | Limited impact, answers are guidance only |
+| Meeting room booking suggestions, built in-house | No | 0 | 4 | Nothing to review beyond listing it in the inventory |
+
 ### Scoring LendLens
 
 | Criterion | Finding | Points to higher tier |
@@ -74,7 +113,7 @@ Fernhill uses four tiers. Tier 1 is the highest.
 | Used in the EU | Yes, classed as high-risk | Yes |
 | Uses generative AI | No | No |
 
-**Result: Tier 1.**
+**Result: Tier 1.** Step 1 applies: LendLens affects access to credit and is high-risk under the EU AI Act, so the tier is automatic. The table above shows the factors that support it.
 
 ## Part D: Result and next steps
 
