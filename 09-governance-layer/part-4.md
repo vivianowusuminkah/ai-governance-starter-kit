@@ -46,18 +46,18 @@ The statuses below are a first pass based on what earlier pieces found. The secu
 | 5.15 Access control and 8.3 Information access restriction | Only the right people see applicant data and scores | Access is limited to underwriters, credit analytics and compliance. Reviews and vendor staff access are not described | To confirm |
 | 8.2 Privileged access rights | Control who can change settings, thresholds and the model | Not described | To confirm |
 | 5.19 to 5.22 Supplier controls | Security terms, audit rights, monitoring and change control for ModelWorks | ModelWorks passed security and financial due diligence. It has had no AI specific assessment | Partly met |
-| 5.23 Use of cloud services | Secure use of the vendor hosted scoring service | The contract names hosting regions in the US and EU. Fernhill should confirm that EU applicant data stays in the EU region | Partly met |
-| 5.34 Privacy and protection of personal data | Lawful, limited use of personal data | Privacy notices exist. There are no AI specific data use rules | Partly met |
+| 5.23 Information security for use of cloud services | Secure use of the vendor hosted scoring service | The contract names hosting regions in the US and EU. Fernhill should confirm that EU applicant data stays in the EU region | Partly met |
+| 5.34 Privacy and protection of PII | Lawful, limited use of personal data | Privacy notices exist. There are no AI specific data use rules | Partly met |
 | 8.24 Use of cryptography | Encrypt data in transit and at rest, including calls to ModelWorks | Encryption is to be confirmed in the security review | To confirm |
 | 8.10 Information deletion and 8.11 Data masking | Keep SSN and national IDs out of the model and mask them in logs and screens | The SSN is not a model input. Masking and retention are not described | To confirm |
 | 8.12 Data leakage prevention | Stop applicant data leaving through exports and downloads | Not described | To confirm |
 | 8.15 Logging | Keep detailed, protected logs that can trace a decision | Logs exist but may lack detail, such as model version (risk R15) | Partly met |
 | 8.16 Monitoring activities | Watch for unusual access, queries and use | A dashboard tracks approval rates. Nothing is described for security or misuse | Partly met |
 | 8.32 Change management | Test and approve changes before release | Fernhill has change control. The vendor can change the model without notice (risk R12) | Partly met |
-| 8.29 Security testing | Penetration test the integration and test the model against abuse | Not described. Ask ModelWorks for its test results | To confirm |
+| 8.29 Security testing in development and acceptance | Penetration test the integration and test the model against abuse | Not described. Ask ModelWorks for its test results | To confirm |
 | 8.8 Management of technical vulnerabilities | Patch and manage weaknesses at Fernhill and the vendor | Not described | To confirm |
 | 5.24 to 5.26 Incident management | Plan for, assess and respond to incidents, including AI incidents | The plan covers security and privacy. It has no definition of an AI incident (risk R13) | Partly met |
-| 5.30 ICT readiness for continuity and 8.13 Backup | Keep lending running if the service fails or is paused | The contract sets availability targets. A fallback such as manual underwriting is not described | Partly met |
+| 5.30 ICT readiness for business continuity and 8.13 Information backup | Keep lending running if the service fails or is paused | The contract sets availability targets. A fallback such as manual underwriting is not described | Partly met |
 | 6.3 Awareness, education and training | Staff understand AI related security risks | Reviewer training is in the action plan. Security content is not described | To confirm |
 
 Result: 9 controls partly met and 9 to confirm.
