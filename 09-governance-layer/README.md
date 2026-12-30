@@ -2,7 +2,7 @@
 
 This document sets out who does what for LendLens at the fictional Fernhill Credit, who can approve, pause or stop it, and how the three lines of defense check each other. It answers questions 4 and 5 of this project. All names and data are fictional. This is a learning project, not legal advice.
 
-[Part 2](part-2.md) covers data governance. Further parts (fairness check, ISO/IEC 27001 view, delivery flow and the combined view) are planned.
+The governance layer has five parts: this one, [data governance](part-2.md), [fairness, explanation and human oversight](part-3.md), [information security (ISO/IEC 27001)](part-4.md) and the [delivery plan, go-live decision and combined view](part-5.md).
 
 ## Why this layer exists
 
@@ -15,6 +15,7 @@ Earlier pieces found a gap against ISO/IEC 42001 control A.3.2: AI roles are nam
 | Business owner (for example the Head of Underwriting) | First | Owns the lending outcome. Requests approval, accepts conditions, answers for results |
 | Model owner (in Credit Risk) | First | Owns the model's performance, monitors it and requests changes from ModelWorks |
 | Technical owner | First | Runs the integration, logging, access controls and releases |
+| Information security lead | First | Runs security controls for the lending platform and the vendor integration, leads the security review and works with the Chief Risk Officer's team on oversight |
 | Human reviewers (underwriters) | First | Review every decline and referral. Can override the model and record why |
 | Vendor manager (with Legal) | First | Manages the ModelWorks contract, documentation, change notices and audit rights |
 | Customer Operations | First | Handles complaints and explanation requests and passes model concerns on |
@@ -32,7 +33,7 @@ ModelWorks is the vendor and sits outside Fernhill's lines of defense. Fernhill 
 
 | Decision | Who decides | Who is consulted | Who is told |
 |----------|-------------|------------------|-------------|
-| Go live (Tier 1) | AI Governance Committee | Model risk team, Privacy lead, Compliance, security, Legal, Vendor manager | Chief Risk Officer, board risk committee |
+| Go live (Tier 1) | AI Governance Committee | Model risk team, Privacy lead, Compliance, Information security lead, Legal, Vendor manager | Chief Risk Officer, board risk committee |
 | Approve with conditions | AI Governance Committee, which names an owner and a date for each condition | The people who must meet the conditions | Business owner |
 | Material model change from ModelWorks | AI Governance Committee, after the Model risk team validates the change | Model owner, Technical owner, Vendor manager | Compliance |
 | Accept a residual risk | The risk owner for Low and Medium. Chief Risk Officer for High | Second line reviewer | AI Governance Committee |
