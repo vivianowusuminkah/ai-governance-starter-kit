@@ -64,7 +64,7 @@ There is no single standard AI lifecycle. The table is a guide, not an official 
 | 5. Validate and test | Testing, evaluation, verification and validation | Verify and validate | A.6.2 verification and validation |
 | 6. Approval | Deployment | Deploy and use | A.6.2 deployment |
 | 7. Operate, 8. Monitor, 9. Re-review | Ongoing monitoring and maintenance | Operate and monitor | A.6.2 operation, monitoring and event logs |
-| 10. Retire | Retirement and decommissioning | Not shown as its own stage | Not shown as its own stage |
+| 10. Retire | Retirement and decommissioning | Not a stage in the lifecycle figure. Decommissioning is covered in GOVERN 1.7 and MANAGE 4.1 | Not shown as its own stage |
 
 ## Reading the tiers
 
