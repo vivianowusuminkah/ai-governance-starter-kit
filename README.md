@@ -24,7 +24,7 @@ Credit scoring is a high-risk use of AI under the EU AI Act. In the US, the same
 | 6 | [Crosswalk to ISO/IEC 42001, NIST AI RMF and the EU AI Act](06-crosswalk/README.md) | Done |
 | 7 | [Risk register](07-risk-register/README.md) | Done |
 | 8 | [Lifecycle diagram and governance flow](08-lifecycle/README.md) | Done |
-| 9 | Governance layer: roles, three lines of defense, fairness check, ISO/IEC 27001 view, delivery flow | Planned |
+| 9 | Governance layer: [roles and three lines of defense](09-governance-layer/README.md) and [data governance](09-governance-layer/part-2.md) are done. Fairness check, ISO/IEC 27001 view, delivery flow and a combined view are planned | In progress |
 
 ## How to read it
 
