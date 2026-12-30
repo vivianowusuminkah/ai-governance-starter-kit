@@ -44,6 +44,13 @@ An intake form is the first step in AI governance. A business team fills it out 
 | Does it use special categories of data (such as race, health or religion)? | No. Protected characteristics are not model inputs. |
 | Where is the data stored and who can access it? | Stored in Fernhill's lending platform. Access is limited to underwriters, credit analytics and compliance. Encryption and access controls to be confirmed in the security review. |
 | Could any inputs act as a stand-in for a protected characteristic? | Possibly, for example postal code. Needs a fairness review. |
+| What data was the model trained on, and where did it come from? | Historical lending data supplied by ModelWorks. The source, time period and size are not documented. Vendor disclosure requested. |
+| How old is the training data, and how much of it is there? | Not known. To be requested from the vendor. |
+| Does the training data cover the people who will be scored (countries, ages, income levels)? | Not known. Fernhill lends in the US, Ireland and Germany, so coverage needs to be checked. |
+| What outcome did the model learn to predict? | Not documented. Likely repayment or default on past loans. Declined applicants have no repayment history, which may skew results. Needs fairness review. |
+| Does the vendor have the right to use the training data? | Not confirmed. To be reviewed by Privacy and Legal. |
+| Will Fernhill's data be used to train or improve the vendor's model, and can the vendor reuse it for other customers? | Fernhill's repayment history is used to adjust the model. Reuse and retention terms are not confirmed. |
+| What data goes into each retrain, and will Fernhill be told before a new version goes live? | Not known. The vendor retrains twice a year. Notice and testing terms to be added to the contract. |
 
 ## Section E: Decisions and people affected
 
